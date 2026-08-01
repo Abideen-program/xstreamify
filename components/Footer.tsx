@@ -35,8 +35,8 @@ const COLS: FooterCol[] = [
 export default function Footer() {
   return (
     <footer className="py-14 text-[13.5px] text-paper/50">
-      <div className="mx-auto max-w-[1180px] px-8">
-        <div className="grid grid-cols-2 gap-8 border-b border-line-dark pb-9 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div className="mx-auto max-w-[1180px] px-4 sm:px-8">
+        <div className="grid grid-cols-1 gap-8 border-b border-line-dark pb-9 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Image src="/logo.png" alt="X-Streamify" width={905} height={212} className="h-7 w-auto" />
             <p className="mt-3.5 max-w-[34ch] text-paper/50">

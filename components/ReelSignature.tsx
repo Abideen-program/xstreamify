@@ -19,7 +19,7 @@ const VARIANT_CLASSES: Record<Frame["variant"], string> = {
   dvd: "bg-gradient-to-br from-[#1a1a1a] to-[#050505] border-white/10",
   photo: "bg-gradient-to-br from-[#1a1a1a] to-[#050505] border-white/10",
   doc: "bg-gradient-to-br from-[#1a1a1a] to-[#050505] border-white/10",
-  play: "bg-gradient-to-br from-brand-red to-brand-red-dim border-brand-red font-semibold text-white",
+  play: "bg-gradient-to-br from-brand-red to-brand-red-dim border-brand-green font-semibold text-white",
 };
 
 function pad(n: number) {

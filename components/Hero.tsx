@@ -4,7 +4,7 @@ import EarlyAccessForm from "./EarlyAccessForm";
 export default function Hero() {
   return (
     <section className="border-b border-line-dark py-16 md:py-24">
-      <div className="mx-auto grid max-w-[1180px] grid-cols-1 items-center gap-12 px-8 md:grid-cols-2 md:gap-16">
+      <div className="mx-auto grid max-w-[1180px] grid-cols-1 items-center gap-12 px-4 sm:px-8 md:grid-cols-2 md:gap-16">
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-red">
             Personal digital vault
