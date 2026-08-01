@@ -2,8 +2,8 @@ import EarlyAccessForm from "./EarlyAccessForm";
 
 export default function CTABand() {
   return (
-    <section className="border-b border-line-dark bg-ink-soft py-18 text-center md:py-20">
-      <div className="mx-auto flex max-w-[1180px] flex-col items-center px-8">
+    <section className="border-b border-line-dark bg-ink-soft py-16 text-center md:py-20">
+      <div className="mx-auto flex max-w-[1180px] flex-col items-center px-4 sm:px-8">
         <h2 className="font-display text-[28px] font-semibold text-paper md:text-[38px]">
           Your media. Your vault. Your <span className="text-brand-green">rules</span>.
         </h2>

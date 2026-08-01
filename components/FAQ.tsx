@@ -50,8 +50,8 @@ export default function FAQ() {
   const [openIdx, setOpenIdx] = useState<string | null>(null);
 
   return (
-    <section id="faq-section" className="border-b border-line-dark bg-ink py-24">
-      <div className="mx-auto max-w-[1180px] px-8">
+    <section id="faq-section" className="border-b border-line-dark bg-ink py-16 md:py-24">
+      <div className="mx-auto max-w-[1180px] px-4 sm:px-8">
         <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-red">Questions</p>
         <h2 className="mt-3.5 font-display text-[28px] font-semibold text-paper md:text-[36px]">
           Frequently asked

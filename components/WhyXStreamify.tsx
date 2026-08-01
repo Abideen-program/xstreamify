@@ -24,8 +24,8 @@ const CARDS: DiffCard[] = [
 
 export default function WhyXStreamify() {
   return (
-    <section id="why-xstreamify" className="border-b border-line-dark bg-ink py-24">
-      <div className="mx-auto max-w-[1180px] px-8">
+    <section id="why-xstreamify" className="border-b border-line-dark bg-ink py-16 md:py-24">
+      <div className="mx-auto max-w-[1180px] px-4 sm:px-8">
         <div className="max-w-[640px]">
           <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-red">
             The X-Streamify difference
@@ -42,7 +42,7 @@ export default function WhyXStreamify() {
 
         <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded border border-line-dark bg-line-dark md:grid-cols-3">
           {CARDS.map((card) => (
-            <div key={card.mark} className="bg-ink-soft p-9">
+            <div key={card.mark} className="bg-ink-soft p-6 sm:p-9">
               <p className="font-mono text-xs tracking-wider text-brand-red">{card.mark}</p>
               <h3 className="mt-3.5 text-xl font-semibold text-paper">{card.title}</h3>
               <p className="mt-2.5 text-[15px] leading-relaxed text-paper/66">{card.body}</p>

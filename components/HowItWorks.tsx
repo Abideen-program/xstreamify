@@ -24,8 +24,8 @@ const STEPS: Step[] = [
 
 export default function HowItWorks() {
   return (
-    <section id="how" className="py-24">
-      <div className="mx-auto max-w-[1180px] px-8">
+    <section id="how" className="py-16 md:py-24">
+      <div className="mx-auto max-w-[1180px] px-4 sm:px-8">
         <p className="font-mono text-xs uppercase tracking-[0.14em] text-brand-red">How it works</p>
         <h2 className="mt-3.5 font-display text-[30px] font-semibold md:text-[42px]">
           From shelf to stream in three steps.
