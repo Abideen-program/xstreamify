@@ -11,7 +11,7 @@ export default function Hero() {
           </p>
           <h1 className="mt-4 max-w-[15ch] font-display text-[38px] font-semibold leading-[1.04] md:text-[58px]">
             Everything you own, finally{" "}
-            <em className="text-brand-green not-italic italic">yours</em> on every screen.
+            <em className="text-brand-green italic">yours</em> on every screen.
           </h1>
           <p className="mt-6 max-w-[44ch] text-lg text-paper/76">
             Upload your DVDs, photo albums, and important documents once. Stream them from any
