@@ -51,3 +51,6 @@ yarn-error.log*
 # Misc
 .cache/
 .temp/
+
+# clerk configuration (can include secrets)
+/.clerk/
